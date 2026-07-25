@@ -3,7 +3,7 @@
 A collection of small Java practice programs, one class per file.
 Most read their input from command-line arguments (`args`).
 
-## Running
+Running
 
 Each program compiles and runs on its own, e.g.:
 
